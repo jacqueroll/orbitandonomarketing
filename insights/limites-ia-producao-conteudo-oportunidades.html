@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Limites da IA no conteúdo: o que resta para as empresas</title>
+<meta name="description" content="Metade da web já é escrita por IA, mas o que ranqueia ainda é humano. Veja os limites da IA no conteúdo e as oportunidades que empresas B2B não veem.">
+<meta name="author" content="Jacqueline Alves">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades">
+<meta property="og:title" content="Limites da IA no conteúdo: o que resta para as empresas">
+<meta property="og:description" content="Metade da web já é escrita por IA, mas o que ranqueia ainda é humano. Veja os limites da IA no conteúdo e as oportunidades que empresas B2B não veem.">
+<link rel="icon" type="image/png" href="/Logo/favicon-512.png">
+<link rel="shortcut icon" href="/Logo/favicon-512.png">
+<link rel="apple-touch-icon" href="/Logo/favicon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#191970;--navy-dark:#141459;--slate-dark:#483D8B;
+  --slate:#6A5ACD;--lilac:#836FFF;--ghost:#F8F8FF;
+  --light:#f0eeff;--light2:#f8f7ff;--border:#e8e6f8;
+  --muted:#9896CC;--text:#191970;--white:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--text);background:var(--ghost);line-height:1.75}
+a{color:var(--slate);text-decoration:none}
+a:hover{color:var(--slate-dark)}
+img{max-width:100%;display:block}
+
+/* NAV */
+nav{background:var(--navy);position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.3)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 2rem;height:72px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.nav-logo svg{width:36px;height:36px;flex-shrink:0}
+.nav-logo-name{display:block;font-size:.95rem;font-weight:700;color:var(--ghost);line-height:1.2}
+.nav-logo-tag{display:block;font-size:.6rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;align-items:center;gap:1.75rem;list-style:none}
+.nav-links a,.nav-links span{font-size:.88rem;font-weight:500;color:var(--ghost);opacity:.85;text-decoration:none;cursor:pointer;transition:opacity .15s}
+.nav-links a:hover,.nav-links span:hover{opacity:1}
+.nav-cta{background:var(--lilac)!important;color:var(--navy)!important;opacity:1!important;padding:.45rem 1.1rem;border-radius:6px;font-weight:700!important}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:.5rem}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--ghost);border-radius:2px}
+
+/* MEGA MENU */
+.has-mega{position:static}
+.mega-menu{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy-dark);border-top:2px solid var(--lilac);box-shadow:0 16px 48px rgba(0,0,0,.45);z-index:300;padding:2rem}
+.has-mega.open .mega-menu{display:block}
+.mega-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.mega-col-title{font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--lilac);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid rgba(131,111,255,.3)}
+.mega-item{display:flex;align-items:flex-start;gap:.75rem;padding:.75rem;border-radius:8px;text-decoration:none;transition:background .15s;margin-bottom:.25rem}
+.mega-item:hover{background:rgba(131,111,255,.12)}
+.mega-item-icon{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.mega-item-text strong{display:block;font-size:.88rem;font-weight:700;color:var(--ghost);margin-bottom:.2rem}
+.mega-item-text span{font-size:.78rem;color:var(--muted);line-height:1.4}
+.mega-badge{display:inline-block;font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(131,111,255,.25);color:var(--lilac);padding:.15rem .45rem;border-radius:4px;vertical-align:middle}
+
+/* ARTICLE LAYOUT */
+.article-header{background:var(--navy);padding:3.5rem 2rem 3rem;text-align:center}
+.back-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:600;color:var(--muted);margin-bottom:1.5rem;transition:color .15s}
+.back-link:hover{color:#F8F8FF}
+.back-link svg{transition:transform .15s}
+.back-link:hover svg{transform:translateX(-3px)}
+.article-cat-badge{display:inline-block;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--lilac);background:rgba(131,111,255,.15);border:1px solid rgba(131,111,255,.35);padding:.28rem .8rem;border-radius:6px;margin-bottom:1rem}
+.article-header h1{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:700;color:#F8F8FF;line-height:1.15;max-width:760px;margin:0 auto 1.25rem}
+.article-meta-bar{display:flex;align-items:center;justify-content:center;gap:1.25rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin-bottom:1.5rem}
+.article-meta-bar span{display:flex;align-items:center;gap:.35rem}
+.article-meta-bar .author-name{font-weight:700;color:rgba(248,248,255,.88)}
+
+/* SHARE BUTTONS */
+.share-bar{display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem}
+.share-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.share-btn{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;padding:.35rem .9rem;border-radius:7px;border:1px solid rgba(131,111,255,.35);background:rgba(131,111,255,.1);transition:all .15s;cursor:pointer;text-decoration:none;font-family:'Plus Jakarta Sans',sans-serif}
+button.share-btn{color:rgba(248,248,255,.82)!important;-webkit-appearance:none;appearance:none;background:rgba(131,111,255,.12);border:1px solid rgba(131,111,255,.4)}
+.share-btn:not(button){color:rgba(248,248,255,.75)}
+.share-btn:hover{color:#F8F8FF!important;background:rgba(131,111,255,.28);border-color:var(--lilac)}
+button.share-btn:hover{color:#F8F8FF!important;background:rgba(131,111,255,.28);border-color:var(--lilac)}
+.article-body button.share-btn{color:var(--slate)!important;background:rgba(106,90,205,.08);border-color:rgba(106,90,205,.3)}
+.article-body button.share-btn:hover{color:var(--slate-dark)!important;background:rgba(106,90,205,.18);border-color:var(--slate)}
+
+/* ARTICLE OUTER: sidebar TOC + content */
+.article-outer{max-width:1100px;margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:240px 1fr;gap:3rem;align-items:start}
+
+/* TABLE OF CONTENTS, sidebar */
+.toc{position:sticky;top:88px;background:var(--white);border:1px solid var(--border);border-radius:12px;padding:1.25rem 1.5rem}
+.toc-title{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:.9rem}
+.toc ol{padding-left:1.1rem}
+.toc li{font-size:.82rem;line-height:1.45;margin-bottom:.55rem}
+.toc li a{color:var(--slate);font-weight:500}
+.toc li a:hover{color:var(--slate-dark)}
+
+/* ARTICLE BODY */
+.article-body h2{font-size:clamp(1.25rem,2.2vw,1.7rem);font-weight:700;color:var(--navy);margin:2.75rem 0 1rem;line-height:1.22}
+.article-body h3{font-size:1.1rem;font-weight:700;color:var(--slate);margin:1.75rem 0 .65rem;line-height:1.4}
+.article-body p{font-size:1rem;line-height:1.8;color:var(--text);margin-bottom:1.25rem}
+.article-body ul,.article-body ol{padding-left:1.5rem;margin-bottom:1.25rem}
+.article-body li{font-size:1rem;line-height:1.75;color:var(--text);margin-bottom:.4rem}
+.article-body strong{font-weight:700}
+.article-body em{font-style:italic}
+.article-body a{color:var(--slate);font-weight:600}
+.article-body a:hover{color:var(--slate-dark)}
+
+/* TABLES */
+.article-body table{width:100%;border-collapse:collapse;margin:1.5rem 0 2rem;font-size:.9rem}
+.article-body th{background:var(--navy);color:#F8F8FF;padding:.75rem 1rem;text-align:left;font-weight:700}
+.article-body td{padding:.7rem 1rem;border-bottom:1px solid var(--border)}
+.article-body tr:nth-child(even) td{background:var(--light2)}
+.article-body th:first-child{border-radius:8px 0 0 0}
+.article-body th:last-child{border-radius:0 8px 0 0}
+
+/* ACCENT BAR (callout) */
+.accent-bar{border-left:4px solid var(--lilac);background:var(--light);border-radius:0 8px 8px 0;padding:1rem 1.5rem;margin:1.5rem 0}
+.accent-bar p{margin-bottom:0;font-size:.95rem}
+
+/* CTA SECTION */
+.cta-section{background:linear-gradient(135deg,var(--slate-dark),var(--slate));border-radius:14px;padding:2.25rem 2rem;margin:3rem 0;text-align:center}
+.cta-section h2{color:#F8F8FF;font-size:1.5rem;margin-bottom:.75rem}
+.cta-section p{color:rgba(248,248,255,.78);max-width:480px;margin:0 auto 1.5rem;font-size:.95rem}
+.btn-cta{display:inline-block;background:#F8F8FF;color:var(--navy);padding:.75rem 2rem;border-radius:8px;font-weight:700;font-size:.92rem}
+.btn-cta:hover{opacity:.9;color:var(--navy)}
+
+/* FAQ */
+.faq-section{margin:2.5rem 0}
+.faq-title{font-size:clamp(1.25rem,2vw,1.6rem);font-weight:700;color:var(--navy);margin-bottom:1.25rem}
+details{border:1px solid var(--border);border-radius:10px;margin-bottom:.75rem;overflow:hidden}
+details[open]{border-color:var(--lilac)}
+summary{padding:1rem 1.25rem;font-size:.95rem;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--white)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'';width:18px;height:18px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%236A5ACD' stroke-width='2.5' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-size:contain;background-repeat:no-repeat;flex-shrink:0;transition:transform .2s}
+details[open] summary::after{transform:rotate(180deg)}
+.faq-answer{padding:1rem 1.25rem 1.25rem;background:var(--light2);font-size:.92rem;line-height:1.7;color:var(--text);border-top:1px solid var(--border)}
+.faq-answer p{margin-bottom:.75rem}
+.faq-answer p:last-child{margin-bottom:0}
+
+/* RELATED ARTICLES */
+.related-section{background:var(--white);border-top:1px solid var(--border);padding:2.5rem 2rem}
+.related-inner{max-width:760px;margin:0 auto}
+.related-title{font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:1.25rem}
+.related-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.related-card{background:var(--ghost);border:1px solid var(--border);border-radius:10px;padding:1.1rem;transition:box-shadow .15s}
+.related-card:hover{box-shadow:0 4px 16px rgba(25,25,112,.08)}
+.related-card .rc-cat{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--lilac);margin-bottom:.4rem}
+.related-card h4{font-size:.88rem;font-weight:700;color:var(--navy);line-height:1.35;margin-bottom:.5rem}
+.related-card h4 a{color:var(--navy)}
+.related-card h4 a:hover{color:var(--slate)}
+.related-card .rc-read{font-size:.78rem;font-weight:600;color:var(--slate)}
+
+/* NEWSLETTER BAND */
+.newsletter-band{background:linear-gradient(135deg,var(--slate-dark),var(--slate));padding:2.5rem 2rem;text-align:center}
+.newsletter-form-wrap{max-width:480px;margin:0 auto}
+
+/* FOOTER */
+footer{background:var(--navy-dark);color:var(--ghost);padding:4rem 2rem 2rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+footer h4{font-size:.75rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--lilac);margin-bottom:1rem}
+footer ul{list-style:none}
+footer ul li{margin-bottom:.5rem}
+footer ul a{font-size:.88rem;color:#C8C5F0;text-decoration:none;transition:color .15s}
+footer ul a:hover{color:var(--lilac)}
+.footer-logo-name{font-size:1rem;font-weight:700;color:var(--ghost);margin-bottom:.2rem}
+.footer-logo-tag{font-size:.65rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.85rem}
+footer p{font-size:.85rem;color:var(--muted);line-height:1.6}
+.footer-bottom{max-width:1200px;margin:0 auto;padding-top:2rem;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-bottom p{font-size:.8rem;color:var(--muted)}
+
+/* MOBILE */
+@media(max-width:960px){
+  .nav-links{display:none;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:1rem 2rem;gap:1rem;align-items:flex-start}
+  .nav-links.open{display:flex}
+  .nav-toggle{display:flex}
+  .mega-menu,.dropdown-menu{position:static;border-top:none;box-shadow:none;padding:.75rem 0}
+  .article-outer{grid-template-columns:1fr;gap:0;padding:2rem 1.25rem}
+  .toc{position:static;margin-bottom:2rem}
+  .related-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .nav-inner{padding:0 1rem}
+  .nav-logo-tag{display:none}
+  .footer-inner{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+}
+
+/* TL;DR */
+.tldr{background:var(--white);border:1px solid var(--border);border-top:4px solid var(--lilac);border-radius:12px;padding:1.25rem 1.5rem;margin:1.75rem 0 2rem}
+.tldr-title{font-size:.72rem!important;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--slate)!important;margin-bottom:.6rem!important}
+.tldr ul{margin-bottom:0}
+.tldr li{font-size:.94rem}
+</style>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "O que resta quando a IA produz tudo? O que quase ninguém está vendo no conteúdo",
+  "description": "Metade da web já é escrita por IA, mas o que ranqueia ainda é humano. Veja os limites da IA no conteúdo e as oportunidades que empresas B2B não veem.",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "inLanguage": "pt-BR",
+  "mainEntityOfPage": "https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades",
+  "author": {
+   "@type": "Person",
+   "name": "Jacqueline Alves",
+   "url": "https://orbitandonomarketing.com.br/sobre-mim"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "Orbitando no Marketing",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://orbitandonomarketing.com.br/Logo/favicon-512.png"
+   }
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Quanto do conteúdo da internet já é feito por IA?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Segundo a Graphite, que analisa amostras aleatórias de artigos em inglês do Common Crawl, cerca de metade dos novos artigos publicados é escrita principalmente por IA, uma proporção estável desde o início de 2025. Em outro estudo da mesma empresa, 86% dos artigos que ranqueiam no Google e 82% dos citados por ChatGPT e Perplexity foram escritos por pessoas."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Conteúdo feito com IA é penalizado pelo Google?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "O Google avalia a qualidade e a utilidade do conteúdo, e seu guia oficial sobre recursos de IA coloca o conteúdo único, útil e original acima de qualquer outra recomendação. O problema do conteúdo genérico feito com IA é ser igual a milhares de outros textos, o que dificulta ranquear e ser citado."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Quais são os principais limites da IA na produção de conteúdo?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "A IA deixa os textos mais parecidos entre si (estudo de Doshi e Hauser na Science Advances), recombina o que já foi publicado sem produzir informação nova, não tem experiência vivida, erra com confiança e conhece menos o português e o contexto brasileiro, que têm menos dados de treinamento de alta qualidade."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "O consumidor brasileiro confia em conteúdo feito com IA?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Depende da qualidade e da transparência. Segundo o Ibpad, 93% dos brasileiros querem que conteúdo feito com IA seja identificado, e a intenção de compra cai quando o público desconfia do uso de IA num anúncio. Segundo a DoubleVerify, 49% reagem positivamente a anúncios feitos com IA que têm acabamento profissional, contra 24% de reação negativa."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Que tipo de conteúdo a IA não consegue produzir?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Conteúdo que depende de algo que só a empresa sabe ou viveu: dados internos ainda não publicados, casos de clientes com contexto real, opinião assinada por especialistas, conhecimento detalhado do contexto brasileiro e material gerado em entrevistas, eventos e conversas com o mercado."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Como uma empresa B2B deve usar IA na produção de conteúdo?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Para acelerar as partes mecânicas: listar perguntas, resumir fontes, propor estruturas e rascunhos, revisar gramática e adaptar formatos. Escolher o ângulo, apurar com clientes e especialistas, inserir experiência real, conferir fatos e decidir o que publicar continuam sendo tarefas de pessoas que conhecem o negócio."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">
+      <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="22" cy="22" r="16" fill="none" stroke="#F8F8FF" stroke-width="2.5"/>
+        <circle cx="34" cy="12" r="7" fill="#6A5ACD"/>
+        <circle cx="11" cy="33" r="5" fill="#836FFF"/>
+        <circle cx="22" cy="22" r="5" fill="#F8F8FF"/>
+      </svg>
+      <div>
+        <span class="nav-logo-name">Orbitando no Marketing</span>
+        <span class="nav-logo-tag">SEO · GEO · AEO</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/">Home</a></li>
+      <li><a href="/sobre-mim">Sobre mim</a></li>
+      <li class="has-mega" id="megaItem">
+        <span onclick="toggleMega(event)">Soluções &#9662;</span>
+        <div class="mega-menu">
+          <div class="mega-grid">
+            <div>
+              <div class="mega-col-title">Para profissionais de marketing</div>
+              <a class="mega-item" href="/guia-marketing-digital">
+                <div class="mega-item-icon" style="background:rgba(131,111,255,.2)">&#128218;</div>
+                <div class="mega-item-text"><strong>Guia para Entrar no Mercado de Marketing Digital</strong><span>PDF completo com 15 capítulos para iniciantes e júniors</span></div>
+              </a>
+              <a class="mega-item" href="/modelo-curriculo">
+                <div class="mega-item-icon" style="background:rgba(106,90,205,.2)">&#128196;</div>
+                <div class="mega-item-text"><strong>Modelo de Currículo para Marketing Digital <span class="mega-badge">Grátis</span></strong><span>Template editável com guia de preenchimento</span></div>
+              </a>
+            </div>
+            <div>
+              <div class="mega-col-title">Para empresas B2B</div>
+              <a class="mega-item" href="/auditoria-visibilidade-ia">
+                <div class="mega-item-icon" style="background:rgba(131,111,255,.2)">&#128269;</div>
+                <div class="mega-item-text"><strong>Auditoria de Visibilidade em IA + SEO Técnico</strong><span>Diagnóstico completo de como sua marca aparece no Google e nas IAs</span></div>
+              </a>
+              <a class="mega-item" href="/consultoria-b2b-saas">
+                <div class="mega-item-icon" style="background:rgba(106,90,205,.2)">&#128200;</div>
+                <div class="mega-item-text"><strong>Consultoria Contínua para B2B SaaS</strong><span>Parceria recorrente para conteúdo, SEO e GEO/AEO</span></div>
+              </a>
+              <a class="mega-item" href="/desenvolvimento-sites">
+                <div class="mega-item-icon" style="background:rgba(131,111,255,.2)">&#128187;</div>
+                <div class="mega-item-text"><strong>Desenvolvimento de Sites para B2B</strong><span>Site institucional do zero, com alinhamento e entrega completa</span></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li><a href="/cases-de-sucesso">Cases</a></li>
+      <li><a href="/insights/" class="active">Insights</a></li>
+      <li><a href="https://orbitandonomarketing.com.br/insights/" target="_blank">Newsletter</a></li>
+      <li><a href="/contato" class="nav-cta">Contato</a></li>
+    </ul>
+    <div class="nav-toggle" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- ARTICLE HEADER -->
+<div class="article-header">
+  <a href="/insights/" class="back-link">
+    <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    Ver todos os artigos
+  </a>
+  <div>
+    <span class="article-cat-badge">Conteúdo · IA · Estratégia</span>
+  </div>
+  <h1>O que resta quando a IA produz tudo? O que quase ninguém está vendo no conteúdo</h1>
+  <div class="article-meta-bar">
+    <span>
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span class="author-name">Jacqueline Alves</span>
+    </span>
+    <span>
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      10 de dezembro de 2026
+    </span>
+    <span>
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      15 min de leitura
+    </span>
+  </div>
+  <div class="share-bar">
+    <span class="share-label">Compartilhar:</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades" target="_blank" class="share-btn">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+      LinkedIn
+    </a>
+    <a href="https://twitter.com/intent/tweet?url=https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades&text=O+que+resta+quando+a+IA+produz+tudo%3F" target="_blank" class="share-btn">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.259 5.631 5.905-5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      X / Twitter
+    </a>
+    <a href="mailto:?subject=Artigo: O que resta quando a IA produz tudo?&body=Achei esse artigo interessante: https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades" class="share-btn">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      E-mail
+    </a>
+    <button class="share-btn" onclick="copyLink()">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      Copiar link
+    </button>
+  </div>
+</div>
+
+<!-- ARTICLE OUTER: sidebar TOC + content -->
+<div class="article-outer">
+
+  <!-- TABLE OF CONTENTS, sidebar esquerda -->
+  <nav class="toc" aria-label="Índice do artigo">
+    <p class="toc-title">O que você vai entender neste artigo</p>
+    <ol>
+      <li><a href="#abundancia">Quando metade da web é escrita por IA</a></li>
+      <li><a href="#limites">Os limites da IA no conteúdo</a></li>
+      <li><a href="#confianca">O que o público brasileiro pensa</a></li>
+      <li><a href="#invisiveis">As oportunidades que quase ninguém vê</a></li>
+      <li><a href="#brasil">A vantagem das empresas brasileiras</a></li>
+      <li><a href="#como-usar-ia">Como usar a IA sem soar como todo mundo</a></li>
+      <li><a href="#inventario">Inventário de ativos próprios</a></li>
+      <li><a href="#consultoria">O conteúdo que resta</a></li>
+      <li><a href="#faq">Perguntas frequentes</a></li>
+    </ol>
+  </nav>
+
+  <!-- ARTICLE BODY -->
+  <article class="article-body">
+
+    <p>Se a IA consegue produzir qualquer texto em segundos, o que ainda diferencia o conteúdo de uma empresa? Tudo aquilo que a IA não consegue tirar do que já foi publicado: <strong>dados próprios, experiência vivida, ponto de vista assinado por alguém, relacionamento com o mercado e conhecimento do contexto local</strong>. A IA recombina o que existe. O que ninguém publicou ainda continua fora do alcance dela, e é exatamente aí que estão as oportunidades que a maioria das empresas não está vendo.</p>
+
+    <p>Os números mostram por que isso importa agora. Segundo a Graphite, agência que analisou amostras aleatórias do Common Crawl, cerca de metade dos novos artigos publicados em inglês na web é escrita principalmente por IA, uma proporção que se estabilizou desde o início de 2025. Mas a mesma Graphite encontrou, num estudo de outubro de 2025, que 86% dos artigos que ranqueiam no Google e 82% dos citados pelo ChatGPT e pelo Perplexity foram escritos por pessoas. Volume e visibilidade andam separados.</p>
+
+    <p>E há um efeito menos óbvio. Um experimento publicado na Science Advances por Anil Doshi (University College London) e Oliver Hauser (Universidade de Exeter) mostrou que histórias escritas com ideias de IA foram avaliadas como mais criativas individualmente, mas ficaram mais parecidas entre si do que as escritas só por pessoas. Quando todo mundo usa a mesma ferramenta, o mercado inteiro começa a soar igual. Este artigo analisa esses limites e mostra como empresas B2B no Brasil podem usar o que a IA não alcança. Pega seu café e vem comigo. ☕️</p>
+
+    <div class="tldr">
+      <p class="tldr-title">TL;DR</p>
+      <ul>
+        <li>Cerca de metade dos novos artigos em inglês é escrita principalmente por IA (Graphite), mas 86% dos que ranqueiam no Google e 82% dos citados por ChatGPT e Perplexity foram escritos por pessoas.</li>
+        <li>A IA melhora textos individualmente, mas deixa o conjunto mais homogêneo (Doshi e Hauser, Science Advances). Conteúdo parecido com o de todo mundo perde valor.</li>
+        <li>No Brasil, 93% querem que conteúdo feito com IA seja identificado, e a intenção de compra cai quando o público desconfia do uso de IA num anúncio (Ibpad, 2026).</li>
+        <li>O que resta para as empresas: dados próprios, casos e experiência de campo, opinião assinada por especialistas, contexto brasileiro (fiscal, regulatório, regional) e relacionamento com o mercado.</li>
+        <li>O português tem relativamente pouco dado de treinamento de alta qualidade, segundo pesquisadores da Unicamp e da Maritaca AI. Conteúdo técnico bem feito em português disputa menos espaço.</li>
+      </ul>
+    </div>
+
+    <h2 id="abundancia">O que acontece quando metade da web é escrita por IA</h2>
+
+    <p>A Graphite acompanha a proporção de artigos gerados por IA desde o lançamento do ChatGPT. O levantamento mais recente, noticiado pela Axios em maio de 2026, analisou 55.400 URLs em inglês sorteadas do Common Crawl. Um ano depois do lançamento do ChatGPT, artigos gerados principalmente por IA eram 35,9% dos novos artigos. Dois anos depois, 48%. Desde o começo de 2025, a proporção ficou em torno de metade.</p>
+
+    <p>A explicação provável para a estabilização está num estudo anterior da própria Graphite: o conteúdo gerado por IA quase não aparece onde as pessoas procuram. Nas buscas do Google, 86% dos artigos que ranqueavam tinham sido escritos por pessoas. Nas citações do ChatGPT e do Perplexity, 82%. Quem apostou em produzir volume com IA descobriu que publicar muito não garante ser lido.</p>
+
+    <table>
+      <thead>
+        <tr><th>Indicador (Graphite)</th><th>Conteúdo gerado principalmente por IA</th><th>Conteúdo escrito por pessoas</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Novos artigos publicados na web (desde 2025)</td><td>Cerca de 50%</td><td>Cerca de 50%</td></tr>
+        <tr><td>Artigos que ranqueiam no Google</td><td>14%</td><td>86%</td></tr>
+        <tr><td>Artigos citados por ChatGPT e Perplexity</td><td>18%</td><td>82%</td></tr>
+      </tbody>
+    </table>
+
+    <p>Uma ressalva de método: a Graphite usou detectores de IA, que erram, e as amostras são de conteúdo em inglês. Os autores estimaram taxas de falso positivo de cerca de 4,2%. Mesmo com essa margem, a distância entre o que é publicado e o que é encontrado é grande demais para ser acaso.</p>
+
+    <p>A leitura que faço é esta: a IA baixou o custo de produzir texto para perto de zero, e qualquer coisa que tem custo zero deixa de ser diferencial. O conteúdo genérico virou commodity. Ele continua existindo, mas não compete mais por atenção, nem nos buscadores, nem nas respostas das IAs.</p>
+
+    <p>Para uma empresa B2B, a consequência prática é desconfortável. Se o seu blog foi construído com artigos que qualquer ferramenta escreveria, ele compete hoje com milhões de textos equivalentes e com as próprias respostas das IAs, que resumem todos eles. A pergunta útil passa a ser outra: o que o seu conteúdo tem que uma IA não conseguiria escrever sozinha?</p>
+
+    <h2 id="limites">Os limites da IA na produção de conteúdo</h2>
+
+    <p>Entender os limites ajuda a decidir onde usar a ferramenta e onde colocar gente. São cinco limites que aparecem de forma consistente nas pesquisas e na prática de quem produz conteúdo.</p>
+
+    <h3>A IA deixa tudo parecido</h3>
+
+    <p>O estudo de Doshi e Hauser na Science Advances tem um desenho simples. Parte dos participantes escreveu contos com acesso a ideias geradas por um modelo de linguagem, parte escreveu sozinha. Os contos com apoio de IA foram avaliados como mais criativos, mais bem escritos e mais agradáveis, principalmente entre os escritores menos criativos. Só que eles também ficaram mais semelhantes entre si. Os autores descrevem a situação como um dilema social: <em>"com a IA generativa, os escritores ficam individualmente melhores, mas, coletivamente, produz-se uma gama mais estreita de conteúdo novo."</em></p>
+
+    <p>Para o marketing B2B, a tradução é direta. Se o seu concorrente e você pedem à mesma ferramenta um artigo sobre "como escolher um ERP", os dois textos vão sair corretos, organizados e quase intercambiáveis. Nenhum dos dois dá ao leitor um motivo para lembrar de qual empresa veio.</p>
+
+    <h3>A IA recombina o que já existe</h3>
+
+    <p>Um modelo de linguagem gera texto a partir do que aprendeu e do que encontra na web. Ele consegue resumir, reorganizar e explicar com clareza. O que ele não consegue é publicar um dado que ninguém mediu, contar um caso que ninguém relatou ou trazer uma conversa com um cliente que nunca foi registrada. Na busca, o Google diz o mesmo com outras palavras: o guia oficial sobre recursos de IA, que analisei no artigo sobre <a href="/insights/geo-busca-agentica-google-brasil">GEO e a nova busca do Google</a>, coloca o conteúdo único, útil e original acima de qualquer outra recomendação.</p>
+
+    <h3>A IA não tem experiência vivida</h3>
+
+    <p>O "E" a mais no E-E-A-T do Google, a experiência, existe porque o leitor dá valor a quem fez a coisa. A IA pode descrever como implantar um sistema de gestão numa indústria. Não pode dizer em que semana o projeto travou, qual área resistiu e o que foi feito para destravar. Esse tipo de detalhe é o que convence um comprador B2B de que a empresa sabe do que está falando.</p>
+
+    <h3>A IA erra com confiança</h3>
+
+    <p>Respostas inventadas continuam aparecendo, e no B2B elas custam caro. Um artigo técnico com uma alíquota errada, uma norma desatualizada ou uma integração que não existe destrói a credibilidade que o conteúdo deveria construir. Revisão por alguém que conhece o assunto deixa de ser luxo.</p>
+
+    <h3>A IA conhece menos o português e o Brasil</h3>
+
+    <p>Pesquisadores da Unicamp e da Maritaca AI, num artigo publicado no Journal of the Brazilian Computer Society em 2025, lembram que o português, apesar de ser a quinta língua mais falada do mundo, ainda tem pouca quantidade de dados de pré-treinamento em grande escala. Na prática, o que as IAs sabem sobre o mercado brasileiro, sobre regras fiscais, sobre particularidades regionais e sobre o vocabulário de cada setor vem de uma base menor e mais desigual do que a disponível em inglês.</p>
+
+    <table>
+      <thead>
+        <tr><th>O que a IA faz bem</th><th>Onde ela para</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Resumir e organizar informação já publicada</td><td>Produzir informação nova, como dados próprios ou resultados de clientes</td></tr>
+        <tr><td>Escrever um texto claro e correto</td><td>Escrever um texto que só a sua empresa poderia ter escrito</td></tr>
+        <tr><td>Explicar um conceito técnico</td><td>Contar o que deu errado num projeto real e como foi resolvido</td></tr>
+        <tr><td>Gerar variações de título, estrutura e formato</td><td>Decidir o que é relevante para o seu cliente, neste momento</td></tr>
+        <tr><td>Traduzir e adaptar textos</td><td>Captar a forma como cada setor brasileiro fala dos próprios problemas</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="confianca">O que o público brasileiro pensa do conteúdo feito por IA</h2>
+
+    <p>A questão da confiança tem dados brasileiros recentes. A pesquisa "Informação e confiança", do Ibpad, ouviu 1.005 brasileiros com 18 anos ou mais, das cinco regiões, entre 22 e 29 de julho de 2026. Quando viram um anúncio inteiramente feito com IA, sem identificação, 41% acharam que era real e só 30% perceberam que era sintético. Mesmo com o aviso "imagens geradas com inteligência artificial", 55,5% não identificaram corretamente.</p>
+
+    <p>Dois números da mesma pesquisa interessam diretamente a quem produz conteúdo de marca. 93% dos entrevistados são a favor de identificar o conteúdo produzido com IA. E, quando as pessoas desconfiam do uso de IA num anúncio, a intenção de compra cai 15% (a reportagem não esclarece se são 15 pontos percentuais ou uma queda relativa de 15%).</p>
+
+    <p>O relatório 2026 Global Insights da DoubleVerify, com dados do Brasil, acrescenta uma nuance. 45% dos consumidores brasileiros dizem ter uma percepção negativa de marcas cujos anúncios aparecem ao lado de conteúdo de baixa qualidade gerado por IA. E 44% reagem negativamente a anúncios feitos com IA que resultam em formatos estranhos ou de baixa qualidade visual. Por outro lado, quando o anúncio feito com IA tem acabamento profissional, 49% reagem positivamente e 24% negativamente.</p>
+
+    <table>
+      <thead>
+        <tr><th>Conteúdo feito com IA sem cuidado</th><th>Conteúdo feito com IA e com cuidado</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Percebido como genérico ou estranho</td><td>Percebido como profissional</td></tr>
+        <tr><td>44% de reação negativa em anúncios de baixa qualidade (DoubleVerify)</td><td>49% de reação positiva e 24% negativa em anúncios bem-acabados (DoubleVerify)</td></tr>
+        <tr><td>Uso de IA escondido, descoberto depois</td><td>Uso de IA transparente, como 93% do público pede (Ibpad)</td></tr>
+        <tr><td>Desconfiança reduz a intenção de compra</td><td>Confiança preservada porque o conteúdo entrega valor</td></tr>
+      </tbody>
+    </table>
+
+    <p>Existe ainda uma distância entre o entusiasmo de quem vende e a confiança de quem compra. A pesquisa Media Reactions 2026, da Kantar, que ouviu 23.452 consumidores e 806 profissionais seniores de marketing em 33 mercados, incluindo o Brasil, encontrou 62% dos profissionais esperando que a IA generativa tenha papel decisivo nas recomendações de marcas. Entre os consumidores, só 23% confiam nas recomendações de marcas feitas por IA. Para quem planeja conteúdo, essa distância é um aviso: o público ainda procura sinais humanos de confiança antes de decidir, e esses sinais precisam estar publicados em algum lugar.</p>
+
+    <p>A conclusão que tiro desses dados é menos dramática do que a manchete costuma sugerir. O público brasileiro aceita bem a IA. O que ele rejeita é conteúdo ruim e uso escondido. A IA funciona como acelerador de qualidade para quem já tem algo a dizer e como acelerador de mediocridade para quem não tem.</p>
+
+    <h2 id="invisiveis">As oportunidades que quase ninguém está vendo</h2>
+
+    <p>Se a IA deixou o conteúdo genérico barato, o valor migrou para o que é escasso. A maioria das empresas B2B tem esses ativos escassos e não usa nenhum deles no marketing. Eles estão espalhados pelo comercial, pelo suporte, pelo time técnico e pela diretoria.</p>
+
+    <h3>1. Os dados que a empresa já tem e nunca publicou</h3>
+    <p>Volume de chamados de suporte por tipo de problema, tempo médio de implantação por porte de cliente, dúvidas mais frequentes do comercial, benchmarks de uso do produto, respostas de pesquisas de satisfação. Tratados com cuidado (anonimizados e respeitando a LGPD), esses dados viram pesquisas próprias que ninguém mais consegue publicar. Na pesquisa de 2026 da Orbit Media, que analisei no artigo sobre <a href="/insights/blog-b2b-resultados-pesquisa-orbit-media-2026">por que os resultados dos blogs despencaram</a>, publicar pesquisa original aparecia associado a 50% mais chance de resultados fortes, e mesmo assim cada vez menos gente fazia isso.</p>
+
+    <h3>2. A experiência de campo</h3>
+    <p>Casos de clientes com contexto real: setor, porte, problema, o que deu errado no caminho e o resultado medido. Um caso honesto, com a parte difícil incluída, vale mais do que dez depoimentos genéricos. E nenhuma IA consegue inventá-lo de forma convincente para o comprador que conhece o setor.</p>
+
+    <h3>3. O ponto de vista assinado</h3>
+    <p>A opinião de um especialista da empresa, com nome e histórico, sobre uma mudança regulatória, uma tendência do setor ou um erro comum dos clientes. Opinião tem risco, porque pode ser contestada. É justamente esse risco que a torna valiosa, já que a IA puxa o texto para o consenso médio. O artigo sobre <a href="/insights/seo-nao-basta-confianca-audiencia-b2b">por que o SEO sozinho já não sustenta uma marca B2B</a> mostra como o Google e as IAs passaram a usar pessoas reconhecidas como sinal de confiança.</p>
+
+    <h3>4. O contexto brasileiro em detalhe</h3>
+    <p>Como uma mudança na reforma tributária afeta o fluxo de nota fiscal de uma empresa de serviços. Como a operação muda entre uma distribuidora no Sul e outra no Nordeste. Qual o vocabulário que o comprador de um setor específico usa. Esse tipo de conteúdo exige conhecimento local que as IAs têm de forma incompleta, e que concorrentes estrangeiros traduzidos não têm.</p>
+
+    <h3>5. O relacionamento com o mercado</h3>
+    <p>Entrevistas com clientes, conversas com parceiros, participação em eventos e associações do setor, webinars com convidados. Tudo isso gera conteúdo que não existia antes da conversa. E gera algo que a IA não produz: pessoas que conhecem a empresa e distribuem o que ela publica.</p>
+
+    <h3>6. A curadoria e a edição</h3>
+    <p>Com tanto conteúdo disponível, decidir o que importa virou serviço. Uma newsletter que seleciona as três mudanças relevantes do mês para o seu setor, com comentário de quem entende, economiza tempo do leitor de um jeito que um resumo automático não economiza, porque carrega julgamento.</p>
+
+    <table>
+      <thead>
+        <tr><th>Conteúdo que qualquer empresa gera com IA</th><th>Conteúdo que só a sua empresa tem</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>"O que é gestão de frotas e por que ela importa"</td><td>"O que 300 chamados de suporte mostram sobre os erros mais comuns na roteirização"</td></tr>
+        <tr><td>"10 dicas para escolher um ERP"</td><td>"Três implantações que atrasaram e o que aprendemos com cada uma"</td></tr>
+        <tr><td>"Tendências de tecnologia para 2027"</td><td>"O que nosso diretor técnico acha que o mercado está superestimando, e por quê"</td></tr>
+        <tr><td>"Como funciona a nota fiscal de serviço"</td><td>"O que muda na emissão de NFS-e para empresas de serviço com a reforma, passo a passo"</td></tr>
+        <tr><td>Resumo das notícias do setor</td><td>Curadoria mensal com comentário de quem atua no setor</td></tr>
+      </tbody>
+    </table>
+
+    <p>Os exemplos da coluna da direita são ilustrativos, mas o padrão é real: todos dependem de algo que a empresa sabe, mediu ou viveu. E todos são mais fáceis de citar por uma IA, porque trazem informação que não existe em outro lugar.</p>
+
+    <h2 id="brasil">Por que as empresas brasileiras têm uma vantagem específica</h2>
+
+    <p>A escassez de dados em português, que limita as IAs, é uma vantagem para quem produz conteúdo original no Brasil. Em muitas categorias B2B, a quantidade de conteúdo técnico e comparativo bem feito em português é pequena. Quando um comprador pergunta ao ChatGPT ou ao Gemini, em português, sobre um problema específico do seu setor, a IA precisa encontrar fontes. Se a sua empresa publicou a informação mais útil e mais específica, ela tem mais chance de ser a fonte do que teria disputando o mesmo assunto em inglês.</p>
+
+    <p>Há também a questão da especificidade local. O comprador brasileiro filtra fornecedores por perguntas que um conteúdo traduzido não responde: nota fiscal, integração com sistemas usados no país, suporte em português, adequação à LGPD, preço em reais. O artigo sobre <a href="/insights/comprador-b2b-brasil-ia-whatsapp-vendas">o comprador B2B brasileiro que já pesquisou com IA</a> detalha essas perguntas e como responder a elas no site e no atendimento.</p>
+
+    <p>Essa vantagem tem prazo. À medida que mais empresas brasileiras descobrirem o caminho, a concorrência por citação em português vai crescer. Quem começa a publicar dados e experiência própria agora constrói uma base de fontes reconhecidas antes que o espaço fique disputado.</p>
+
+    <h2 id="como-usar-ia">Como usar a IA sem soar como todo mundo</h2>
+
+    <p>Nada disso significa abandonar a ferramenta. A IA é excelente para acelerar as partes mecânicas do trabalho. O ponto é dividir o trabalho de forma que o humano fique com o que só ele faz.</p>
+
+    <table>
+      <thead>
+        <tr><th>Etapa</th><th>O que a IA pode fazer</th><th>O que precisa de uma pessoa</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pauta</td><td>Listar perguntas frequentes e lacunas de conteúdo</td><td>Escolher o ângulo que só a empresa pode oferecer</td></tr>
+        <tr><td>Apuração</td><td>Resumir fontes públicas e organizar dados</td><td>Entrevistar clientes e especialistas, levantar dados internos</td></tr>
+        <tr><td>Redação</td><td>Propor estrutura e um primeiro rascunho</td><td>Inserir experiência, exemplos reais e opinião</td></tr>
+        <tr><td>Revisão</td><td>Apontar erros de gramática e frases longas</td><td>Conferir fatos, cortar o genérico e decidir o que fica</td></tr>
+        <tr><td>Distribuição</td><td>Adaptar o texto para formatos e canais</td><td>Levar o conteúdo a pessoas e comunidades que confiam no autor</td></tr>
+      </tbody>
+    </table>
+
+    <p>Dois cuidados práticos. Primeiro, a revisão humana precisa ser de alguém que conhece o assunto. A pesquisa da Orbit Media mostrou o editor humano associado a quase o dobro de chance de resultados fortes, e a edição feita só com IA com a menor taxa da categoria. Segundo, a transparência. Se 93% do público quer saber quando a IA foi usada, uma política simples e visível sobre como a empresa usa IA no conteúdo protege a confiança em vez de arriscá-la.</p>
+
+    <h2 id="inventario">Um inventário dos ativos que só a sua empresa tem</h2>
+
+    <p>O primeiro passo prático é descobrir o que a empresa já tem e não usa. Um inventário simples, feito em uma ou duas semanas, costuma revelar mais material do que o time de marketing imagina.</p>
+
+    <table>
+      <thead>
+        <tr><th>Área</th><th>Ativo a procurar</th><th>Como vira conteúdo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Suporte</td><td>Chamados categorizados, dúvidas recorrentes</td><td>Guias práticos, pesquisas sobre problemas do setor, FAQ técnico</td></tr>
+        <tr><td>Comercial</td><td>Objeções, perguntas da primeira reunião, motivos de perda</td><td>Comparativos honestos, páginas de preço e implementação, conteúdo para cada objeção</td></tr>
+        <tr><td>Produto e operação</td><td>Dados de uso, tempos de implantação, benchmarks</td><td>Relatório anual próprio, indicadores do setor</td></tr>
+        <tr><td>Clientes</td><td>Resultados, histórias de projeto, depoimentos</td><td>Casos com contexto, entrevistas, webinars com convidados</td></tr>
+        <tr><td>Especialistas internos</td><td>Opiniões, previsões, críticas a práticas do mercado</td><td>Artigos assinados, posts no LinkedIn, participação em podcasts e eventos</td></tr>
+        <tr><td>Diretoria</td><td>Visão sobre o setor, decisões estratégicas</td><td>Cartas anuais, análises de mudanças regulatórias</td></tr>
+      </tbody>
+    </table>
+
+    <p>Com o inventário em mãos, a IA volta a ser útil: ajuda a organizar, estruturar e adaptar esse material para diferentes formatos. O que muda é a matéria-prima. Em vez de pedir à ferramenta que invente um assunto, a empresa entrega a ela algo que só a empresa sabe.</p>
+
+    <h2 id="consultoria">O conteúdo que resta é o que só a sua empresa pode publicar</h2>
+
+    <p>A IA tornou fácil produzir texto e difícil ser lembrado. Para empresas B2B, a resposta passa por organizar um programa de conteúdo em torno do que é escasso: dados próprios, experiência de campo, especialistas com nome e contexto brasileiro, com a IA trabalhando nas etapas em que ela de fato economiza tempo.</p>
+
+    <p>A <a href="/consultoria-b2b-saas">Consultoria Contínua para B2B SaaS</a> da Orbitando no Marketing trabalha nesse formato. Ela faz o inventário dos ativos de conteúdo da empresa, converte dados internos e experiência dos especialistas em pautas, define onde a IA entra no processo e onde entra a revisão humana, e acompanha mês a mês como esse conteúdo aparece no Google e nas respostas de IA. O objetivo é publicar menos coisas genéricas e mais coisas que só a sua empresa poderia ter escrito.</p>
+
+    <p>Se antes disso você quer saber como a sua empresa aparece hoje nas respostas de IA e quais concorrentes ocupam o espaço, a <a href="/auditoria-visibilidade-ia">Auditoria de Visibilidade em IA + SEO Técnico</a> faz esse diagnóstico.</p>
+
+
+    <!-- FAQ -->
+    <div class="faq-section">
+      <h2 class="faq-title" id="faq">Perguntas frequentes</h2>
+
+      <details>
+        <summary>Quanto do conteúdo da internet já é feito por IA?</summary>
+        <div class="faq-answer">
+          <p>Segundo a Graphite, que analisa amostras aleatórias de artigos em inglês do Common Crawl, cerca de metade dos novos artigos publicados é escrita principalmente por IA, uma proporção estável desde o início de 2025. Em outro estudo da mesma empresa, 86% dos artigos que ranqueiam no Google e 82% dos citados por ChatGPT e Perplexity foram escritos por pessoas.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Conteúdo feito com IA é penalizado pelo Google?</summary>
+        <div class="faq-answer">
+          <p>O Google avalia a qualidade e a utilidade do conteúdo, e seu guia oficial sobre recursos de IA coloca o conteúdo único, útil e original acima de qualquer outra recomendação. O problema do conteúdo genérico feito com IA é ser igual a milhares de outros textos, o que dificulta ranquear e ser citado.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Quais são os principais limites da IA na produção de conteúdo?</summary>
+        <div class="faq-answer">
+          <p>A IA deixa os textos mais parecidos entre si (estudo de Doshi e Hauser na Science Advances), recombina o que já foi publicado sem produzir informação nova, não tem experiência vivida, erra com confiança e conhece menos o português e o contexto brasileiro, que têm menos dados de treinamento de alta qualidade.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>O consumidor brasileiro confia em conteúdo feito com IA?</summary>
+        <div class="faq-answer">
+          <p>Depende da qualidade e da transparência. Segundo o Ibpad, 93% dos brasileiros querem que conteúdo feito com IA seja identificado, e a intenção de compra cai quando o público desconfia do uso de IA num anúncio. Segundo a DoubleVerify, 49% reagem positivamente a anúncios feitos com IA que têm acabamento profissional, contra 24% de reação negativa.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Que tipo de conteúdo a IA não consegue produzir?</summary>
+        <div class="faq-answer">
+          <p>Conteúdo que depende de algo que só a empresa sabe ou viveu: dados internos ainda não publicados, casos de clientes com contexto real, opinião assinada por especialistas, conhecimento detalhado do contexto brasileiro e material gerado em entrevistas, eventos e conversas com o mercado.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Como uma empresa B2B deve usar IA na produção de conteúdo?</summary>
+        <div class="faq-answer">
+          <p>Para acelerar as partes mecânicas: listar perguntas, resumir fontes, propor estruturas e rascunhos, revisar gramática e adaptar formatos. Escolher o ângulo, apurar com clientes e especialistas, inserir experiência real, conferir fatos e decidir o que publicar continuam sendo tarefas de pessoas que conhecem o negócio.</p>
+        </div>
+      </details>
+    </div>
+
+    <!-- SHARE BOTTOM -->
+    <div style="margin-top:2.5rem;padding-top:1.75rem;border-top:1px solid var(--border)">
+      <p style="font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.75rem">Compartilhar este artigo</p>
+      <div class="share-bar" style="justify-content:flex-start">
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades" target="_blank" class="share-btn">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://twitter.com/intent/tweet?url=https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades" target="_blank" class="share-btn">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.259 5.631 5.905-5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X / Twitter
+        </a>
+        <a href="mailto:?subject=Artigo: O que resta quando a IA produz tudo?&body=https://orbitandonomarketing.com.br/insights/limites-ia-producao-conteudo-oportunidades" class="share-btn">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          E-mail
+        </a>
+        <button class="share-btn" onclick="copyLink()">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          Copiar link
+        </button>
+      </div>
+    </div>
+
+  </article>
+</div>
+
+<!-- RELATED ARTICLES -->
+<div class="related-section">
+  <div class="related-inner">
+    <h3 class="related-title">Artigos relacionados</h3>
+    <div class="related-grid">
+      <div class="related-card">
+        <p class="rc-cat">Conteúdo · SEO · IA</p>
+        <h4><a href="/insights/blog-b2b-resultados-pesquisa-orbit-media-2026">Seu blog ainda dá resultado? O que a pesquisa da Orbit Media com 1.042 profissionais mostra sobre conteúdo em 2026</a></h4>
+        <a href="/insights/blog-b2b-resultados-pesquisa-orbit-media-2026" class="rc-read">Ler artigo</a>
+      </div>
+      <div class="related-card">
+        <p class="rc-cat">SEO · Marca</p>
+        <h4><a href="/insights/seo-nao-basta-confianca-audiencia-b2b">Por que o SEO sozinho já não sustenta uma marca B2B, e o que o Google passou a recompensar</a></h4>
+        <a href="/insights/seo-nao-basta-confianca-audiencia-b2b" class="rc-read">Ler artigo</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER BAND -->
+<div class="newsletter-band">
+  <div class="newsletter-form-wrap">
+    <div data-reach-form="22c061ca-1ddf-4b0a-a9a9-52e1021274ab"></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo-name">Orbitando no Marketing</div>
+      <div class="footer-logo-tag">SEO · GEO · AEO</div>
+      <p>Consultoria estratégica de marketing digital para empresas B2B que querem aparecer no Google e nas IAs generativas. Por Jacqueline Alves.</p>
+    </div>
+    <div>
+      <h4>Para profissionais</h4>
+      <ul>
+        <li><a href="/guia-marketing-digital">Guia para Iniciantes</a></li>
+        <li><a href="/modelo-curriculo">Modelo de Currículo</a></li>
+      </ul>
+      <h4 style="margin-top:1.25rem">Para empresas B2B</h4>
+      <ul>
+        <li><a href="/auditoria-visibilidade-ia">Auditoria de Visibilidade em IA</a></li>
+        <li><a href="/consultoria-b2b-saas">Consultoria Contínua B2B SaaS</a></li>
+        <li><a href="/desenvolvimento-sites">Desenvolvimento de Sites</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Me conheça</h4>
+      <ul>
+        <li><a href="/sobre-mim">Sobre mim</a></li>
+        <li><a href="/cases-de-sucesso">Cases de sucesso</a></li>
+      </ul>
+      <h4 style="margin-top:1.25rem">Newsletter</h4>
+      <ul>
+        <li><a href="https://orbitandonomarketing.com.br/insights/" target="_blank">Orbitando no Marketing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Fale comigo</h4>
+      <ul>
+        <li><a href="/contato">Contato</a></li>
+        <li><a href="https://www.linkedin.com/in/jacquelinealvesoliveira" target="_blank">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Orbitando no Marketing. Todos os direitos reservados.</p>
+    <p><a href="/politica-privacidade" style="color:var(--muted);text-decoration:none;transition:color .15s" onmouseover="this.style.color='#836FFF'" onmouseout="this.style.color='var(--muted)'">Política de Privacidade</a></p>
+  </div>
+</footer>
+
+<script>
+function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}
+function toggleMega(e){
+  e.stopPropagation();
+  var m=document.getElementById('megaItem');
+  m.classList.toggle('open');
+}
+document.addEventListener('click',function(){
+  var m=document.getElementById('megaItem');
+  if(m)m.classList.remove('open');
+});
+function copyLink(){
+  navigator.clipboard.writeText(window.location.href).then(function(){
+    const btns=document.querySelectorAll('.share-btn');
+    btns.forEach(b=>{if(b.textContent.includes('Copiar')){const orig=b.innerHTML;b.innerHTML='<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Copiado!';setTimeout(()=>{b.innerHTML=orig;},2000);}});
+  });
+}
+</script>
+<script>
+(function(){
+  var MAX_TRIES=3, RETRY_MS=3000, tries=0;
+  function checkAndInit(){
+    if(window.__reachEmbed && typeof window.__reachEmbed.init==='function'){
+      window.__reachEmbed.init();
+    }
+  }
+  function loadReach(){
+    var old=document.querySelector('script[data-reach-script]');
+    if(old) old.parentNode.removeChild(old);
+    var s=document.createElement('script');
+    s.setAttribute('data-reach-script','1');
+    s.src='https://cdn-reach.hostinger.com/js/embed.js?_='+Date.now();
+    s.onload=function(){
+      setTimeout(function(){
+        checkAndInit();
+        var el=document.querySelector('[data-reach-form]');
+        if(el && !el.querySelector('iframe') && tries<MAX_TRIES){
+          tries++;
+          setTimeout(loadReach, RETRY_MS);
+        }
+      }, 800);
+    };
+    s.onerror=function(){
+      if(tries<MAX_TRIES){ tries++; setTimeout(loadReach, RETRY_MS); }
+    };
+    document.body.appendChild(s);
+  }
+  if(document.readyState==='loading'){
+    document.addEventListener('DOMContentLoaded', loadReach);
+  } else {
+    loadReach();
+  }
+})();
+</script>
+</body>
+</html>
